@@ -5,6 +5,12 @@
 
 ---
 
+![index|600](https://img.233146176.xyz/i/2026/07/02/12jc6gi-1.png)
+
+![talking|600](https://img.233146176.xyz/i/2026/07/02/12jw5gz-1.png)
+
+---
+
 ## 设计哲学：为什么不只是一个 Chatbot？
 
 单 Agent + System Prompt 能做口语陪练。但加上**异步评估**和**会话治理**后，问题变成了**多 Agent 协作与信息流编排**——这正是 AI 应用从 Demo 走向系统的关键一步。
