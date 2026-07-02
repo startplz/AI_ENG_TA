@@ -7,7 +7,7 @@
 
 ![index|600](https://img.233146176.xyz/i/2026/07/02/12jc6gi-1.png)
 
-![talking|600](https://img.233146176.xyz/i/2026/07/02/12jw5gz-1.png)
+![talking|600](https://img.233146176.xyz/i/2026/07/02/12n2r2f-1.png)
 
 ---
 
